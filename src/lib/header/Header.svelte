@@ -249,7 +249,9 @@
   }
   .line {
     fill: none;
-    transition: stroke-dasharray 400ms, stroke-dashoffset 400ms;
+    transition:
+      stroke-dasharray 400ms,
+      stroke-dashoffset 400ms;
     stroke: var(--header-color);
     stroke-width: 5.5;
     stroke-linecap: round;

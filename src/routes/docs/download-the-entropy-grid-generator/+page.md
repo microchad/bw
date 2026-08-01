@@ -6,7 +6,6 @@ There are currently 3 options for natively working with the Border Wallets tool 
 2. Sparrow Wallet's Border Wallets integration available [here](https://github.com/sparrowwallet/sparrow/releases). A video demonstration of how to use this is available [here](https://www.youtube.com/watch?v=wHQrvCGVkTw) courtesy of BTC Sessions.
 3. The DTails integration by Desobediente Tecnológico (coming soon [here](https://github.com/DesobedienteTecnologico/dtails)).
 
-
 ## 1. Downloading the EGG (original Entropy Grid Generator)
 
 Download the latest files below or check out the older [releases](https://github.com/microchad/borderwallets/releases)
@@ -14,7 +13,6 @@ Download the latest files below or check out the older [releases](https://github
 - **Border Wallets Entropy Grid Generator:** [borderwallets.html](https://github.com/microchad/borderwallets/releases/latest/download/borderwallets.html)
 - **Hash File:** [borderwallets.txt](https://github.com/microchad/borderwallets/releases/latest/download/borderwallets.txt)
 - **Signature File:** [borderwallets.txt.asc](https://github.com/microchad/borderwallets/releases/latest/download/borderwallets.txt.asc)
-
 
 ## Verifying the Border Wallets EGG Release
 

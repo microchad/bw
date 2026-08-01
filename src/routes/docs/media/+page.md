@@ -36,8 +36,6 @@
 
 <iframe src="https://anchor.fm/nodesignal/embed/episodes/Nodesignal-Techboost---E04---Updates-Juli--August-2022-e1nu0t4/a-a8hmip3" height="152" width="100%" frameborder="0" scrolling="no"></iframe>
 
-
-
 # Articles
 
 ## Bitcoin Magazine
@@ -72,5 +70,3 @@ https://www.criptonoticias.com/tecnologia/sparrow-wallet-1-7-anade-privacidad-se
 
 Border Wallets: A New Way to Create and Easily Memorize Bitcoin Seed Phrases<br>
 https://www.nasdaq.com/articles/border-wallets%3A-a-new-way-to-create-and-easily-memorize-bitcoin-seed-phrases
-
-

@@ -1,5 +1,5 @@
 <script>
-  import { browser } from '$app/env';
+  import { browser } from '$app/environment';
   import Grid from '../lib/Grid.svelte';
   import { wordList } from '../lib/wordList';
   import cards from '../lib/cards.json';
