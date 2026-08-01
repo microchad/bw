@@ -20,7 +20,7 @@ Having 12 words as a representation for an Entropy Grid instead of a PDF file ma
 
 > **NB: Recovery is only available with Deterministric Entropy Grids.**
 >
-> Maximum Entropy Grids use 19580-bits of entropy - with this supracosmic-level of randomness, it is not possible to offer regenerative recovery phrases. Maximum Entropy Grids therefore need to be stored securely once generated.
+> A Maximum Entropy Grid is one of 2048! possible arrangements (about 19,580 bits) and is not derived from any smaller secret, so there is nothing that a Recovery Phrase could encode. This does not make the resulting wallet stronger than one made from a Deterministic Grid - the wallet's strength is set by how many cells your pattern selects (11 or 23 words) either way. What it means is that the grid itself exists in no other form, and so Maximum Entropy Grids need to be stored securely once generated.
 
 ## Regenerating a Deterministic Grid
 

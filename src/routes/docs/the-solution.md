@@ -8,6 +8,8 @@ Border Wallets provide a method for memorising seed phrases using three componen
 
 **Combined, these three factors comprise your Border Wallet.**
 
+The Entropy Grid is what carries the entropy of your wallet - it is the equivalent of your seed phrase, and it should be stored and protected exactly as carefully as one. Your Pattern is an additional layer on top of the grid, in the same way that a BIP-39 passphrase is an additional layer on top of a seed phrase: someone holding your grid still has to guess your pattern, and someone who has your pattern but not your grid has nothing. Keep the grid secret, and keep the pattern in your head - see our [Best Practices](https://www.borderwallets.com/docs/best-practices).
+
 Using our offline, browser-based Entropy Grid Generator ('EGG') - users can generate their own entropically-secured, randomised grid of all 2048 BIP-39 compliant seed words, and then apply a memorable pattern or set of cell co-ordinates to it - which only they know - in order to create a wallet.
 
 Whilst the EGG is browser-based, it is designed to work offline on an air-gapped PC, Mac or Linux machine - or even using Tails - and runs locally in the browser. To use it, simply download it, transfer it to the machine of your choice and start generating Entropy Grids.
@@ -18,7 +20,7 @@ Whilst the EGG is browser-based, it is designed to work offline on an air-gapped
 
 ### Evil maid attack difficulty adjustment = up. Memorisation difficulty adjustment = down.
 
-As each unique Entropy Grid contains a complete list of all BIP-39 seed words in randomised format, and the users' patterns exist only in their heads, users will store their Entropy Grid (or its Recovery Phrase) physically or digitally. Because the Entropy Grid comprises all 2048 Bitcoin seed words, any evil maid attacks are faced with an upward difficulty adjustment that is significantly higher than they would be with plain text seed phrase backups.
+As each unique Entropy Grid contains a complete list of all BIP-39 seed words in randomised format, and the users' patterns exist only in their heads, users will store their Entropy Grid (or its Recovery Phrase) physically or digitally. Because the Entropy Grid comprises all 2048 Bitcoin seed words, any evil maid attacks are faced with an upward difficulty adjustment that is significantly higher than they would be with plain text seed phrase backups. This is a second layer of defence, not a licence to store grids casually - the first layer is that the grid, like a seed phrase backup, should not be found at all.
 
 ### Additional security
 
