@@ -11,11 +11,14 @@
     .map((h = '') => navList[h])
     .flat();
   pageList.unshift('Start');
-  let pageIndex = pageList.findIndex((t = '') => urlify(t) === $page.url.pathname.slice(6));
-  pageIndex = pageIndex < 0 ? 0 : pageIndex;
-  export let currentPage = pageList[pageIndex];
-  export let previousPage = pageIndex === 0 ? '' : pageList[pageIndex - 1];
-  export let nextPage = pageIndex >= pageList.length - 1 ? '' : pageList[pageIndex + 1];
+  // This is a persistent SvelteKit layout, so it is not torn down between /docs/*
+  // navigations - every value below has to recompute when the URL changes.
+  $: slug = $page.url.pathname.slice(6);
+  $: rawIndex = pageList.findIndex((t = '') => urlify(t) === slug);
+  $: pageIndex = rawIndex < 0 ? 0 : rawIndex;
+  $: currentPage = pageList[pageIndex];
+  $: previousPage = pageIndex === 0 ? '' : pageList[pageIndex - 1];
+  $: nextPage = pageIndex >= pageList.length - 1 ? '' : pageList[pageIndex + 1];
 </script>
 
 <svelte:head>

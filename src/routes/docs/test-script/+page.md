@@ -10,12 +10,12 @@ The test should be conducted on the platforms and versions that are supported by
 
 1. Launch the Application
 
-- [ ]  Launch app and check Border Wallets feature is enabled
+- [ ] Launch app and check Border Wallets feature is enabled
 - [ ] Navigate to Border Wallets feature and check the following are accessible
-	- [ ] Generate blank Pattern Grid
-	- [ ] Generate new Entropy Grid
-	- [ ] Recover existing Entropy Grid via Recovery Phrase
-	- [ ] Recover existing Entropy Grid via Import Entropy Grid / Load PDF
+  - [ ] Generate blank Pattern Grid
+  - [ ] Generate new Entropy Grid
+  - [ ] Recover existing Entropy Grid via Recovery Phrase
+  - [ ] Recover existing Entropy Grid via Import Entropy Grid / Load PDF
 
 2. Generate Blank Pattern Grid
 
@@ -68,10 +68,10 @@ The test should be conducted on the platforms and versions that are supported by
 - [ ] Shows Derivation Path
 - [ ] Prompts user to Import Keystore
 - [ ] Shows Settings
-	- [ ] Policy Type, e.g. Single Signature
-	- [ ] Script Type, e.g. Native Segwit
-- [ ]  Shows Script Policy
-	- [ ] Descriptor - e.g. wpkh (BIP39)
+  - [ ] Policy Type, e.g. Single Signature
+  - [ ] Script Type, e.g. Native Segwit
+- [ ] Shows Script Policy
+  - [ ] Descriptor - e.g. wpkh (BIP39)
 - [ ] Shows Keystores
 - [ ] Shows option to review Seed Phrase
 - [ ] Shows correct seed which matches Entropy Grid pattern selection
@@ -82,7 +82,6 @@ The test should be conducted on the platforms and versions that are supported by
 - [ ] Prompts user to Create or Enter Password, if desired
 
 - End of Test -
-
 
 Test Result
 
