@@ -16,7 +16,7 @@ It is worth noting that Border Wallets also have use cases beyond memorisation (
 
 All of the entropy in your Border Wallet is derived from the Entropy Grid unless you use a good source of entropy to generate your pattern. There is usually no real entropy in the pattern because we are human, and tend to apply memorable patterns to things which may make them predictable. Entropy is the measure of randomness and true randomness is very hard to remember. Patterns need to be remembered so they need to be - in most use cases - memorable and not random.
 
-There are ways of making your pattern less easy to guess if your Entropy Grid is discovered by an evil maid. For example:
+Your first line of defence is therefore that your grid should never be found - treat it with the same care as a seed phrase backup (see our [Best Practices](https://www.borderwallets.com/docs/best-practices)). If it is found anyway, these measures make your pattern harder to guess:
 
 - making a pattern that isn't so obvious to guess (see our demo video for one example)
 - selecting your pattern cells in an order that is less guessable to others (but you will remember!)

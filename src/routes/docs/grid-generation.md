@@ -31,7 +31,11 @@ When populating the list of seed words in the Word Grids, only the first four le
 
 <caption>You choose from a drop-down menu which grid type to generate</caption>
 
-Both of the types of entropy that users can select are very secure - 128-bit in the case of the Deterministic Grid, and 19,580 for Maximum Entropy Grids. Which one users select will depend on whether they want to have the option to write down - in plain text - a set of words that allows them to restore their Entropy Grid using a backup recovery phrase at a later time (Deterministic Entropy).
+Both options produce a wallet of the same strength - that is set by how many cells your pattern selects (11 or 23 words), not by the grid.
+
+The difference is how hard the **grid itself** is to reproduce. A Deterministic Grid is derived from a 12-word Recovery Phrase, so it is fixed by 128 bits of entropy - the same as a 12-word Bitcoin seed. A Maximum Entropy Grid is one of 2048! possible arrangements (about 19,580 bits) and cannot be derived from anything, which is why no Recovery Phrase can be offered for it.
+
+Choose Deterministic if you want the option of a written 12-word backup of your grid. Choose Maximum Entropy if you would rather the grid exist in no other form.
 
 ![entropy options](/entropy-small.png)
 

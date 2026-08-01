@@ -4,11 +4,12 @@ Here are some tips for ensuring you maximise the security of your Border Wallet.
 
 > General tips
 
+- Treat your Entropy Grid with the same care and OpSec attentiveness as you would a full seed phrase backup. The grid carries the entropy of your wallet; your pattern is an additional layer on top of it, in the same way a BIP-39 passphrase is an additional layer on top of a seed phrase.
 - Download and use the Entropy Grid Generator on an air-gapped, offline computer.
 - Number & date each Entropy Grid you generate. This will help you later if you generate multiple grids. Spaces are provided in the headers for making notes.
 - Devise a pattern or mark cell co-ordinates for your Border Wallet on the blank Pattern Grid before you commit it to your Entropy Grid - this avoids word bias.
 - Do not use the same cell more than once. If you do, you will not be able to import your entropy grid into Sparrow Wallet. However, if your pattern does use the same cell more than once, then you can still use the EGG.
-- The order in which you select cells offers an additional layer of security and attack-protection. For 11 cell patterns, there are 39 million possible combinations for the order; for 23 cell patterns, there are 258 quintillion order combinations.
+- The order in which you select cells offers an additional layer of security and attack-protection. For 11 cell patterns, there are 39 million possible combinations for the order; for 23 cell patterns, there are over 25 sextillion (2.6 × 10²²) order combinations.
 - The more Entropy Grids you generate, the harder it will be for an attacker to know which one(s) you have used. More grids = more noise; more noise = more work needed to attack. You must remember which ones you have used, though!
 - You should be the only one who knows the Pattern that provides the correct counterpart to your Entropy Grid, unless you trust any 3rd parties in the same way you would trust them with your private keys.
 - Use a passphrase ('25th word') when creating your Border Wallet.
@@ -33,7 +34,6 @@ Here are some tips for ensuring you maximise the security of your Border Wallet.
 These tips are aimed at users whose physical security is relatively strong. As well as following the General Tips above, you may wish to consider these tips:
 
 - Keep your Entropy Grids secret for as long as practically possible - if you don't need to share it with someone - e.g. legacy handover, etc. then don't.
-- Ideally, treat your Entropy Grid - and especially any corresponding patterns that you generate - with the same care and OpSec attentiveness as you would treat a full seed phrase backup.
 
 > 🏃‍♂️ FLIGHT MODE TIPS
 
