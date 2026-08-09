@@ -52,4 +52,6 @@ Here you will see a field presented for you to enter a Recovery Phrase. Go ahead
 
 Check your downloads. That's it. You have regenerated a Deterministic Entropy Grid.
 
+> **TIP:** Every generated and regenerated grid now shows a short **Grid Fingerprint**. Check that the fingerprint on your regenerated grid matches the one on your original - if they match, you have reproduced exactly the same grid. See [Grid Fingerprint](/docs/grid-fingerprint) for more.
+
 Now let's look at Encryption.
