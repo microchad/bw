@@ -8,7 +8,7 @@ The fingerprint is a compact identity for your grid. It is derived from the exac
 
 The main use is confidence during recovery. If you ever regenerate your grid from your Recovery Phrase, check that the fingerprint on the newly generated grid matches the one on your original. If they match, you have reproduced exactly the same grid, and therefore exactly the same wallet. If they differ, something about your input was not identical, and you should stop and check before relying on the result.
 
-This is most valuable for the Own Passphrase (Advanced) option. Spacing and capitalisation are part of your passphrase: "My Phrase" and "my  phrase" produce different grids, and therefore different wallets. Recording the fingerprint alongside your grid, and checking it on every regeneration, tells you immediately whether you have typed your passphrase exactly as before.
+This is most valuable for the Own Passphrase (Advanced) option. Spacing and capitalisation are part of your passphrase: <span style="white-space: pre">"My Phrase"</span> and <span style="white-space: pre">"my&nbsp;&nbsp;phrase"</span> produce different grids, and therefore different wallets. Recording the fingerprint alongside your grid, and checking it on every regeneration, tells you immediately whether you have typed your passphrase exactly as before.
 
 > **NOTE:** The Grid Fingerprint is a convenience for verification. It is not a secret, and it is not a substitute for keeping your grid and Recovery Phrase safe. It reveals nothing that would help an attacker reproduce your grid.
 
